@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="UTF-8">
+<title>Els reis de la Corona d'Aragó</title>
+
+<link href="https://fonts.googleapis.com/css2?family=MedievalSharp&family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    background: radial-gradient(circle at top, #6b4a2b, #2c1a0f 70%);
+    color: #f5e6c8;
+    overflow: hidden;
+}
+
+.slide {
+    display: none;
+    padding: 80px;
+    height: 100vh;
+    box-sizing: border-box;
+}
+
+.slide.active {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    animation: fade 1s ease;
+}
+
+.slide::before {
+    content: "";
+    position: absolute;
+    inset: 30px;
+    border: 6px double #d4af37;
+    border-radius: 20px;
+    box-shadow: inset 0 0 40px rgba(0,0,0,0.6);
+    pointer-events: none;
+}
+
+@keyframes fade {
+    from {opacity: 0; transform: scale(0.98);}
+    to {opacity: 1; transform: scale(1);}
+}
+
+h1, h2 {
+    font-family: 'MedievalSharp', cursive;
+    color: #ffd700;
+    text-shadow: 3px 3px 6px #000;
+    margin-bottom: 20px;
+}
+
+h1 { font-size: 64px; }
+h2 { font-size: 44px; }
+
+p {
+    font-size: 22px;
+    line-height: 1.7;
+    max-width: 900px;
+}
+
+.ornament {
+    font-size: 32px;
+    margin: 20px 0;
+    color: #d4af37;
+}
+
+.controls {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 10;
+}
+
+button {
+    background: linear-gradient(#ffd700, #c9a400);
+    border: none;
+    padding: 14px 22px;
+    margin: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 10px;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+button:hover {
+    background: linear-gradient(#ffec8b, #d4af37);
+    transform: translateY(-2px);
+}
+
+.progress {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    height: 6px;
+    background: #ffd700;
+    width: 0%;
+    transition: width 0.4s;
+}
+</style>
+</head>
+
+<body>
+
+<div class="slide active">
+    <h1>👑 Els reis de la Corona d'Aragó 👑</h1>
+    <div class="ornament">✦ ✧ ✦</div>
+    <p><strong>De Jaume I el Conqueridor fins a Ferran el Catòlic</strong></p>
+    <p>Aquesta presentació mostra els reis que van governar la Corona d’Aragó i les seves accions més importants.</p>
+</div>
+
+<div class="slide">
+    <h2>Pere II el Gran (1276–1285)</h2>
+    <div class="ornament">⚔️</div>
+    <p>Fill de Jaume I, va expandir el poder mediterrani.</p>
+    <p>Va conquerir Sicília després de les Vespres Sicilianes.</p>
+    <p>Va intentar mantenir bones relacions amb la noblesa i els estats veïns.</p>
+    <p>El seu regnat va establir les bases del prestigi internacional de la Corona.</p>
+</div>
+
+<div class="slide">
+    <h2>Alfons II el Franc (1285–1291)</h2>
+    <div class="ornament">⛵</div>
+    <p>Va consolidar la flota i el poder naval de la Corona d’Aragó.</p>
+    <p>Va conquerir definitivament Menorca i reforçar la influència al Mediterrani.</p>
+    <p>També va promoure la cultura i la diplomàcia amb altres regnes.</p>
+    <p>El seu regnat va ser breu però va sentar les bases de futurs èxits.</p>
+</div>
+
+<div class="slide">
+    <h2>Jaume II el Just (1291–1327)</h2>
+    <div class="ornament">📜</div>
+    <p>Rei diplomàtic i reformador.</p>
+    <p>Va incorporar Sardenya a la Corona d’Aragó.</p>
+    <p>Va reorganitzar l’administració reial i la recaptació de tributs.</p>
+    <p>El seu regnat va equilibrar diplomàcia i conquestes militars.</p>
+</div>
+
+<div class="slide">
+    <h2>Alfons III el Benigne (1327–1336)</h2>
+    <div class="ornament">⚖️</div>
+    <p>Rei de caràcter conciliador i moderat.</p>
+    <p>Va reforçar el paper de la noblesa i les institucions pactistes.</p>
+    <p>Va mantenir la pau interna tot i les tensions amb algunes baronies.</p>
+    <p>També va promoure el comerç i la prosperitat de la Corona.</p>
+</div>
+
+<div class="slide">
+    <h2>Pere III el Cerimoniós (1336–1387)</h2>
+    <div class="ornament">🏰</div>
+    <p>Un dels reis més importants de la Corona d’Aragó.</p>
+    <p>Va consolidar el poder reial i va annexionar definitivament Mallorca.</p>
+    <p>Va liderar conflictes mediterranis i reforçar la cort cultural.</p>
+    <p>El seu llarg regnat va combinar diplomàcia, guerra i reformes internes.</p>
+</div>
+
+<div class="slide">
+    <h2>Joan I el Caçador (1387–1396)</h2>
+    <div class="ornament">🦌</div>
+    <p>Apassionat de la caça, la música i les arts.</p>
+    <p>Va protegir la cultura i la vida cortesana.</p>
+    <p>El seu regnat va ser curt, amb problemes econòmics i luxes reials.</p>
+    <p>Va intentar mantenir la influència mediterrània de la Corona.</p>
+</div>
+
+<div class="slide">
+    <h2>Martí I l’Humà (1396–1410)</h2>
+    <div class="ornament">📚</div>
+    <p>Rei culte, just i amb formació humanista.</p>
+    <p>Va morir sense hereu, provocant una crisi successòria greu.</p>
+    <p>Va enfrontar dificultats polítiques i nobles opositors.</p>
+    <p>També va promoure reformes judicials i culturals dins la Corona.</p>
+</div>
+
+<div class="slide">
+    <h2>Ferran I d’Antequera (1412–1416)</h2>
+    <div class="ornament">🤝</div>
+    <p>Primer rei de la dinastia Trastàmara a la Corona d’Aragó.</p>
+    <p>Escollit mitjançant el Compromís de Casp per evitar conflictes.</p>
+    <p>Va buscar estabilitzar el regne després de la crisi successòria.</p>
+    <p>També va reforçar lligams amb Castella i la noblesa interna.</p>
+</div>
+
+<div class="slide">
+    <h2>Alfons IV el Magnànim (1416–1458)</h2>
+    <div class="ornament">🌊</div>
+    <p>Gran impulsor de l’expansió mediterrània.</p>
+    <p>Va conquerir el Regne de Nàpols i establir una cort influent a Itàlia.</p>
+    <p>Va afavorir l’humanisme, les arts i la cultura cortesana.</p>
+    <p>També va reforçar el prestigi internacional de la Corona d’Aragó.</p>
+</div>
+
+<div class="slide">
+    <h2>Joan II el Sense Fe (1458–1479)</h2>
+    <div class="ornament">⚔️</div>
+    <p>Regnat molt conflictiu i marcat per la Guerra Civil Catalana.</p>
+    <p>Va enfrontar-se a la noblesa i a les institucions catalanes.</p>
+    <p>Va haver de gestionar disputes successòries i internes.</p>
+    <p>És considerat un dels regnats més difícils del període.</p>
+</div>
+
+<div class="slide">
+    <h2>Ferran II el Catòlic (1479–1516)</h2>
+    <div class="ornament">👑</div>
+    <p>Va governar conjuntament amb Isabel de Castella.</p>
+    <p>Va posar les bases de l’Estat espanyol modern.</p>
+    <p>Va reforçar la unió dinàstica i la política exterior mediterrània.</p>
+    <p>També va promoure reformes administratives i culturals importants.</p>
+</div>
+
+<div class="controls">
+    <button onclick="prev()">⬅ Anterior</button>
+    <button onclick="next()">Següent ➡</button>
+</div>
+
+<div class="progress" id="progress"></div>
+
+<script>
+let slides = document.querySelectorAll('.slide');
+let index = 0;
+let progress = document.getElementById('progress');
+
+function showSlide(i) {
+    slides.forEach(s => s.classList.remove('active'));
+    slides[i].classList.add('active');
+    progress.style.width = ((i + 1) / slides.length) * 100 + "%";
+}
+
+function next() {
+    index = (index + 1) % slides.length;
+    showSlide(index);
+}
+
+function prev() {
+    index = (index - 1 + slides.length) % slides.length;
+    showSlide(index);
+}
+
+document.addEventListener("keydown", e => {
+    if (e.key === "ArrowRight") next();
+    if (e.key === "ArrowLeft") prev();
+});
+</script>
+
+</body>
+</html>
+
